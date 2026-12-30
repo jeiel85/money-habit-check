@@ -1,4 +1,6 @@
-# Money Habit Check
+# 오늘의 돈 습관 체크 (Money Habit Check) — 앱인토스 미니앱 기획
+
+**[소개 페이지](https://jeiel85.github.io/money-habit-check/)** · 지금은 기획·설계 문서 단계이고 앱 코드는 아직 없습니다.
 
 **오늘의 돈 습관 체크**는 하루 30초 동안 돈과 관련된 작은 습관을 체크하고, 연속 달성일과 절약 추정 금액을 기록하는 Apps in Toss 미니앱입니다.
 
